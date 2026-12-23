@@ -1,0 +1,6 @@
+# cyber-db-runner/req-pin-audit
+.env.local
+*.log
+dist/
+.obsidian/workspace.json
+.DS_Store
