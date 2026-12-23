@@ -1,0 +1,1 @@
+Reads package lists from a YAML config, skips # comment lines, and prints unpinned Python requirements as TSV rows suitable for git pre-commit hooks.
